@@ -1,5 +1,3 @@
-<h2>歡迎使用Nothgard繁體化工具</h2>
-
 
 <table>
   <tr>
