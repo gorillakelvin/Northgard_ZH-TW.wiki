@@ -58,7 +58,7 @@
  </tr>
  <tr>
   <td>若你確保localize.exe是位於正確的位置,便可點選<code>安裝</code>。 <br>
-  * 建議用家安裝前備份<code>res.pak</code>，若出現錯誤可以還原
+  * 建議用家安裝前備份<code>res.pak</code>，若出現錯誤可以進行還原
   </td>
  </tr>
 </dl>
